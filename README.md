@@ -1,6 +1,6 @@
 # exam_schedule
 # Распоред за испити
 
-![Листа](screenshots/1.jpeg)
-![Детали](screenshots/2.jpeg)
-![Детали](screenshots/3.jpeg)
+![Листа](screenshots/1.png)
+![Детали](screenshots/2.png)
+![Детали](screenshots/3.png)
